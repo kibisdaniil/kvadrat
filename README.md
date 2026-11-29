@@ -17,14 +17,14 @@
 
 1. Клонируйте репозиторий и перейдите в папку:
    ```bash
-   git clone https://github.com/username/kvadrat.git
+   git clone https://github.com/kibisdaniil/kvadrat.git
    cd kvadrat
    ```
 2. Установите зависимости (для сервера и клиента сразу):
    ```bash
    npm install
    ```
-3. Создайте демо-данные (по умолчанию 120 объявлений, ~94 пользователя; **очищает БД**):
+3. Создайте демо-данные:
    ```bash
    npm run seed
    ```
